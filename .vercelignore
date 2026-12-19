@@ -1,0 +1,9 @@
+docs
+scripts
+shots
+.taste-skill
+.next-build
+.env*
+.vercel
+*.log
+AGENTS.md

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.next-build/
+out/
+.env*
+.vercel
+.taste-skill/
+docs/
+scripts/
+shots/
+*.log
